@@ -1,0 +1,37 @@
+# Secrets
+.env
+
+# Base de données
+*.db
+*.db-shm
+*.db-wal
+
+# ChromaDB
+chroma_store/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
